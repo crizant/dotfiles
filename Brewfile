@@ -6,6 +6,8 @@ brew "fastfetch"
 brew "fish"
 # Plugin manager for the Fish shell
 brew "fisher"
+# GitHub command-line tool
+brew "gh"
 # Polyglot runtime manager (asdf rust clone)
 brew "mise"
 # Deep clean and optimize your Mac
